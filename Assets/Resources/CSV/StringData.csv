@@ -1,0 +1,57 @@
+KEY,KO
+COMMON_BTN_CONFIRM,확인
+MSG_TITLE,알림
+UNIT_NAME_1,방패병
+UNIT_NAME_2,관통병
+UNIT_NAME_3,정비병
+ENEMY_NAME_1,잡몹
+ENEMY_NAME_2,돌진병
+ENEMY_NAME_3,사수
+LANE_NAME_0,왼쪽
+LANE_NAME_1,가운데
+LANE_NAME_2,오른쪽
+WAVE_TXT_ROW,{0}초  {1}  {2} ×{3}
+WAVE_TXT_WARNING,{0} ×{1}
+UPGRADE_NAME_1,방패병 저지 +1
+UPGRADE_NAME_2,관통병 최대 타격 +1
+UPGRADE_NAME_3,첫 교대 보호막
+UPGRADE_NAME_4,관통병 공격력 +1
+UPGRADE_NAME_5,정비병 보호막 강화
+UPGRADE_DESC_1,전열의 방패병이 적을 {0}명 더 저지합니다.
+UPGRADE_DESC_2,관통병의 탄이 같은 줄의 적을 {0}명 더 맞힙니다.
+UPGRADE_DESC_3,전투 중 첫 교대 때 드래그한 유닛이 보호막 {0}을 얻습니다.
+UPGRADE_DESC_4,관통병의 피해가 {0} 늘어납니다.
+UPGRADE_DESC_5,정비병의 보호막이 {0} 늘어납니다.
+UNIT_TXT_BLOCK,저지 {0}
+UNIT_TXT_HITS,타격 {0}
+UNIT_TXT_DOWN,전투 불능
+GAME_TXT_BATTLE,전투 {0}/{1}
+GAME_TXT_TIME,{0}
+GAME_TXT_CARGO,화물차 {0}/{1}
+GAME_TXT_SWAP,교대 {0}
+GAME_TXT_SWAP_LOCK,교대 잠김
+GAME_TXT_NEXT,다음  {0}
+GAME_TXT_NEXT_NONE,다음 등장 없음 · 버티세요
+GAME_TXT_UPGRADE,강화  {0}
+GAME_TXT_UPGRADE_NONE,강화 없음
+GAME_TXT_TIME_LABEL,남은 시간
+READY_TITLE,전투 {0} 준비
+READY_TXT_WAVE,웨이브 예고
+READY_TXT_HINT,유닛을 끌어 칸을 바꾸세요. 전투 중 교대는 {0}번입니다.
+READY_BTN_START,전투 시작
+READY_BTN_DEV,개발용 10회 반복
+UPGRADE_TITLE,전투 {0} 승리
+UPGRADE_TXT_THREAT,다음 전투 {0} 주요 위협
+UPGRADE_TXT_PICK,강화 하나를 고르세요
+THREAT_TXT_2,사수가 레인 중간에 멈춰 전열을 쏩니다. 한 줄에 둘을 세울지 나눌지 정하세요.
+THREAT_TXT_3,왼쪽과 오른쪽 위협이 짧은 간격으로 옵니다. 교대 순서가 중요합니다.
+RESULT_TITLE_WIN,최종 승리
+RESULT_TITLE_LOSE,패배
+RESULT_TXT_WIN,세 전투를 모두 버텼습니다.\n선택한 강화: {0}
+RESULT_TXT_LOSE,전투 {0}에서 화물차가 부서졌습니다.\n첫 전투 배치부터 다시 시작합니다.
+RESULT_BTN_RETRY,처음부터 다시
+TOAST_TXT_SWAP_LOCK,교대권을 모두 썼습니다
+TOAST_TXT_DOWN,전투 불능 유닛은 옮길 수 없습니다
+TOAST_TXT_BATTLE_START,전투 시작
+TOAST_TXT_DEV_LOOP,개발용 반복 {0}/{1}
+FLOAT_TXT_DAMAGE,-{0}
